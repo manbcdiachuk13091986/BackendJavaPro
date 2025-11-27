@@ -1,7 +1,7 @@
 package lesson01;
 
 public class ThreadExample {
-    public static void main(String[]args) {
+    public static void main(String[] args) {
         System.out.println("Главный поток начинает работу");
         MyThread thread1 = new MyThread("Поток-1");
         MyThread thread2 = new MyThread("Поток-2");
@@ -12,6 +12,6 @@ public class ThreadExample {
         thread2.start();
         System.out.println("Главный поток продолжает свою работу");
         // Главный поток НЕ ЖДЕТ завершения thread1 и thread2
-// Таким образом, все три потока выполняются параллельно
+// Таким образом, все три потока выполняются параллельно}
     }
 }
